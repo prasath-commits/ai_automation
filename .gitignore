@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.venv/
+
+# Private vault exports
+private-vault-exports/
+private_vault_exports/
+vault-exports/
+vault_exports/
